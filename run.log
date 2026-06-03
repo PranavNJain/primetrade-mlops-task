@@ -1,0 +1,23 @@
+2026-06-03T04:54:58 | INFO     | ============================================================
+2026-06-03T04:54:58 | INFO     | Job started
+2026-06-03T04:54:58 | INFO     |   input   : data.csv
+2026-06-03T04:54:58 | INFO     |   config  : config.yaml
+2026-06-03T04:54:58 | INFO     |   output  : metrics.json
+2026-06-03T04:54:58 | INFO     |   log-file: run.log
+2026-06-03T04:54:58 | INFO     | ============================================================
+2026-06-03T04:54:58 | INFO     | Config loaded — version=v1 | seed=42 | window=5
+2026-06-03T04:54:58 | INFO     | NumPy random seed set to 42
+2026-06-03T04:54:58 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-06-03T04:54:58 | INFO     | Computing rolling mean (window=5) ...
+2026-06-03T04:54:58 | INFO     | Rolling mean computed — window=5 | NaN warm-up rows=4
+2026-06-03T04:54:58 | INFO     | Generating binary signals ...
+2026-06-03T04:54:58 | INFO     | Signals generated — valid=9996 | signal_1_count=4989 | signal_0_count=5007
+2026-06-03T04:54:58 | INFO     | Metrics summary:
+2026-06-03T04:54:58 | INFO     |   rows_processed : 9996
+2026-06-03T04:54:58 | INFO     |   signal_rate    : 0.4991
+2026-06-03T04:54:58 | INFO     |   latency_ms     : 44
+2026-06-03T04:54:58 | INFO     |   seed           : 42
+2026-06-03T04:54:58 | INFO     |   version        : v1
+2026-06-03T04:54:58 | INFO     | Metrics written to metrics.json
+2026-06-03T04:54:58 | INFO     | Job completed successfully.
+2026-06-03T04:54:58 | INFO     | ============================================================
